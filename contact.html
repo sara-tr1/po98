@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>جامعة المستقبل | التواصل</title>
+  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+<header class="header"><div class="nav-wrap">
+  <a class="brand" href="index.html"><span class="brand-mark">م</span><span>جامعة المستقبل<small>AL-MUSTAQBAL UNIVERSITY</small></span></a>
+  <nav aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="about.html">الجامعة والكليات</a><a href="contact.html" aria-current="page">التواصل</a></nav><a class="btn btn-small" href="https://uomus.edu.iq/">الموقع الرسمي</a>
+</div></header>
+<main>
+  <section class="page-head"><div class="wrap"><p class="eyebrow">التواصل والقبول</p><h1>نحن هنا لإرشادك</h1><p>بيانات الاتصال الرسمية ونموذج تدريبي للاستفسارات.</p></div></section>
+  <section class="wrap section contact-grid">
+    <div class="contact-info">
+      <h2>زيارة الجامعة</h2>
+      <dl><dt>العنوان</dt><dd>العراق، بابل، طريق الحلة – النجف.</dd><dt>الرقم المختصر المنشور</dt><dd><a href="tel:6163">6163</a></dd><dt>البريد الإلكتروني</dt><dd><a href="mailto:info@uomus.edu.iq">info@uomus.edu.iq</a></dd></dl>
+      <a class="contact-link" href="https://uomus.edu.iq/Home/ContactUs">صفحة التواصل الرسمية</a>
+      <img src="campus.webp" alt="صورة توضيحية لحرم جامعي">
+    </div>
+    <form id="contactForm" class="panel">
+      <h2>استفسار تجريبي</h2><p class="note">نموذج تعليمي محلي، لا يرسل البيانات إلى الجامعة.</p>
+      <label for="name">الاسم الكامل</label><input id="name" name="name" required maxlength="70" placeholder="اسم تجريبي">
+      <label for="email">البريد الإلكتروني</label><input id="email" name="email" type="email" required placeholder="student@example.com">
+      <label for="subject">الموضوع</label><input id="subject" name="subject" required maxlength="100" placeholder="القبول أو استفسار عن كلية">
+      <label for="message">الرسالة</label><textarea id="message" name="message" required rows="5" maxlength="400" placeholder="اكتب استفسارك هنا"></textarea>
+      <p class="note" id="length">0 / 400 حرف</p><button class="btn" type="submit">معاينة الاستفسار</button>
+      <div id="result" class="notice" role="status" hidden></div>
+    </form>
+  </section>
+  <section class="wrap section faq"><h2>استفسارات شائعة</h2>
+    <details><summary>كيف أطلع على الكليات والأقسام؟</summary><p>تجد القائمة الكاملة في <a class="text-link" href="https://uomus.edu.iq/Home/Colleges/index.php">الدليل الرسمي للكليات</a>.</p></details>
+    <details><summary>كيف أعرف شروط القبول والأجور؟</summary><p>راجع <a class="text-link" href="https://edu.uomus.edu.iq/Home/Admission">صفحة القبول الرسمية</a> وتواصل مع الجامعة، إذ تختلف الشروط حسب السنة والتخصص.</p></details>
+    <details><summary>هل يتم إرسال الاستفسار من هذا الموقع؟</summary><p>لا، هذا مشروع أكاديمي غير رسمي. يُظهر النموذج نتيجة تحقق محلية فقط.</p></details>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><span>جامعة المستقبل · مشروع جامعي غير رسمي</span><a href="https://uomus.edu.iq/">الجامعة الرسمية</a><span>الصور توضيحية</span></div></footer>
+</body></html>
